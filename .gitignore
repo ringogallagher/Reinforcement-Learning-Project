@@ -1,0 +1,31 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MemoryCaptures/
+
+UserSettings/
+Logs/
+
+# IDE garbage
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# ML agents logs/models
+**/summaries/
+**/models/
+**/results/
+**/checkpoints/
+**/Tensorboard/
+
+# OS files
+.DS_Store
+Thumbs.db
+
